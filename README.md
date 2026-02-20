@@ -1,0 +1,1 @@
+This will be the a base dev container definition for open-claw development.
